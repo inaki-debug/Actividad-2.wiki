@@ -29,3 +29,35 @@
 * Traslación positiva de l5*cos(θ5) sobre y4
 * Traslación positiva de l5*sin(θ5) sobre x4
 
+# Ejercicio 2
+<img width="1040" height="781" alt="image" src="https://github.com/user-attachments/assets/fe67d3b7-eeed-4a47-93ca-488d9e45a408" />
+
+## Marcos de referencia de cada transformación
+![WhatsApp Image 2026-02-23 at 22 29 09 (1)](https://github.com/user-attachments/assets/a45d9349-d2b6-463c-8be6-bd852c914811)
+
+## Transformaciones 
+
+### A1 a A2
+* Rotación positiva de 90° sobre y0
+* Traslación positiva de l1 sobre z0
+
+### A2 a A3
+* No existe rotación
+* Traslación negativa de l2*cos(θ2) sobre y1
+* Traslación negativa de l2*sin(θ2) sobre x1
+
+### A3 a A4
+* Rotación negativa de 90° sobre x2
+* Traslación positiva de l3*cos(θ3) sobre y2
+* Traslación positiva de l3*sin(θ3) sobre x2
+
+### A4 a A5
+* Rotación positiva de 90° sobre x3
+* Traslación positiva de l4 sobre z3
+
+### A5 a A6
+* Rotación negativa de 90° sobre x4
+* Traslación positiva de l5*cos(θ5) sobre y4
+* Traslación positiva de l5*sin(θ5) sobre x4
+
+
