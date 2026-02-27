@@ -33,6 +33,8 @@
 
 ![WhatsApp Image 2026-02-26 at 20 45 18](https://github.com/user-attachments/assets/6c4e3530-003b-4e66-852c-446960aa9dc9)
 ![WhatsApp Image 2026-02-26 at 20 45 18(1)](https://github.com/user-attachments/assets/5b66420a-c3e0-43bd-84c6-254b3c3a8113)
+![WhatsApp Image 2026-02-26 at 20 45 18(2)](https://github.com/user-attachments/assets/5309ac17-27a8-4331-9a8e-da7dc979a121)
+
 
 
 # Ejercicio 2
