@@ -29,6 +29,12 @@
 * Traslación positiva de l5*cos(θ5) sobre y4
 * Traslación positiva de l5*sin(θ5) sobre x4
 
+## Matrices de transformación
+
+![WhatsApp Image 2026-02-26 at 20 45 18](https://github.com/user-attachments/assets/6c4e3530-003b-4e66-852c-446960aa9dc9)
+![WhatsApp Image 2026-02-26 at 20 45 18(1)](https://github.com/user-attachments/assets/5b66420a-c3e0-43bd-84c6-254b3c3a8113)
+
+
 # Ejercicio 2
 <img width="1040" height="781" alt="image" src="https://github.com/user-attachments/assets/fe67d3b7-eeed-4a47-93ca-488d9e45a408" />
 
