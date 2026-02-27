@@ -68,4 +68,11 @@
 * Traslación positiva de l5*cos(θ5) sobre y4
 * Traslación positiva de l5*sin(θ5) sobre x4
 
+## Matrices de transformación
+
+![WhatsApp Image 2026-02-26 at 20 45 18(3)](https://github.com/user-attachments/assets/b91ad4a9-0e7b-4a23-9a16-5d6228db1745)
+![WhatsApp Image 2026-02-26 at 20 45 18(4)](https://github.com/user-attachments/assets/d3473702-78da-484c-9b08-6b4f424d2835)
+
+
+
 
